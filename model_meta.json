@@ -1,0 +1,73 @@
+{
+  "best_model_name": "AdaBoost",
+  "needs_scale": false,
+  "features": [
+    "CPU_Usage",
+    "Memory_Usage",
+    "Disk_Usage",
+    "Network_Latency",
+    "Active_Connections",
+    "Error_Rate",
+    "Requests_per_sec",
+    "Response_Time",
+    "Temperature"
+  ],
+  "results": {
+    "Logistic Regression": {
+      "accuracy": 0.8985,
+      "f1": 0.5653,
+      "roc_auc": 0.9771,
+      "precision": 0.4024,
+      "recall": 0.9496,
+      "cv_f1_mean": 0.5609,
+      "cv_f1_std": 0.0155
+    },
+    "Decision Tree": {
+      "accuracy": 0.956,
+      "f1": 0.7471,
+      "roc_auc": 0.9514,
+      "precision": 0.622,
+      "recall": 0.9353,
+      "cv_f1_mean": 0.6767,
+      "cv_f1_std": 0.0185
+    },
+    "Random Forest": {
+      "accuracy": 0.975,
+      "f1": 0.8148,
+      "roc_auc": 0.9917,
+      "precision": 0.8397,
+      "recall": 0.7914,
+      "cv_f1_mean": 0.8091,
+      "cv_f1_std": 0.0338
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.979,
+      "f1": 0.8456,
+      "roc_auc": 0.9919,
+      "precision": 0.8647,
+      "recall": 0.8273,
+      "cv_f1_mean": 0.8193,
+      "cv_f1_std": 0.0284
+    },
+    "AdaBoost": {
+      "accuracy": 0.979,
+      "f1": 0.8478,
+      "roc_auc": 0.9944,
+      "precision": 0.854,
+      "recall": 0.8417,
+      "cv_f1_mean": 0.8085,
+      "cv_f1_std": 0.024
+    }
+  },
+  "feature_importance": {
+    "CPU_Usage": 0.374,
+    "Memory_Usage": 0.0362,
+    "Disk_Usage": 0.0518,
+    "Network_Latency": 0.0437,
+    "Active_Connections": 0.0242,
+    "Error_Rate": 0.0467,
+    "Requests_per_sec": 0.0401,
+    "Response_Time": 0.3394,
+    "Temperature": 0.044
+  }
+}
